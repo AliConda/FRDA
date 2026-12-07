@@ -1,0 +1,12 @@
+# Python 3.9
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.13.1
+scikit-learn==1.6.1
+pydeseq2==0.4.12
+# versions below not recorded for the paper run; any recent version should work
+matplotlib
+h5py
+xlrd
+openpyxl
+pillow

@@ -1,0 +1,45 @@
+key,mode,lookup,claim_in_paper,cited_in
+R_review,query,"Friedreich ataxia[ti] AND review[pt] AND (2018:2026[dp]) AND (clinical[tiab] OR pathogenesis[tiab])",FRDA is inherited disease of nerve system and heart; frataxin needed for Fe-S clusters; sensory neurons/spinal cord/heart degenerate; loss of walking; longer shorter GAA repeat -> earlier onset,Introduction
+R_campuzano,query,"Campuzano V[au] AND 1996[dp] AND Friedreich[ti]",Most patients have expanded GAA repeat in both FXN copies (discovery paper),Introduction
+R_moxie,query,"omaveloxolone[ti] AND Friedreich[ti] AND Lynch DR[au] AND 2021[dp]",Omaveloxolone MOXIe trial,Introduction
+R_ml_rare,query,"(machine learning[ti] OR artificial intelligence[ti]) AND rare disease*[ti] AND review[pt]",ML proposed for rare diseases (repurposing / progression); data are small,Introduction
+R_fang,crossref,"Fang Chen artificial intelligence rare neurological diseases Egyptian Journal of Neurology Psychiatry and Neurosurgery 2026",AI in rare neurological diseases review (closest general work),Introduction
+R_ricotti,pmid,36658420,ML on wearable motion data tracks FRDA progression,Introduction
+R_composite,pmid,40399385,ML and multimodal data for composite progression biomarkers in FRDA,Introduction
+R_facoms,query,"Friedreich ataxia[ti] AND natural history[tiab] AND (FACOMS[tiab] OR Clinical Outcome Measures[tiab])",Large clinical natural-history cohort (FACOMS),Introduction; Discussion
+R_efacts,query,"EFACTS[tiab] AND Friedreich[ti] AND Reetz K[au]",European natural-history cohort (EFACTS),Introduction; Discussion
+R_faicd,crossref,"Friedreich's ataxia integrated clinical database FA-ICD Critical Path Institute",Clinical data pooled (FA-ICD); controlled access,Introduction; Discussion
+R_geo,query,"Gene Expression Omnibus[ti] AND (Barrett T[au] OR Clough E[au]) AND Nucleic Acids Res[ta]",GEO public repository,Introduction
+R_maddock,query,"Friedreich[ti] AND transcriptomic dysregulation[ti] AND meta-analysis[ti]",2026 meta-analysis pooled FRDA transcriptomic datasets across cell types (also GSE319887 data),Introduction; Methods
+R_lamb,query,"Lamb J[au] AND Connectivity Map[ti] AND 2006[dp]",Connectivity Map / signature reversal,Introduction; Methods
+R_subramanian,query,"Subramanian A[au] AND L1000[ti] AND 2017[dp]",LINCS L1000: 1.3M profiles; mostly cancer cell lines; CMap score / NCS / BING genes,Introduction; Methods; Discussion
+R_sirota,query,"Sirota M[au] AND 2011[dp] AND drug[ti] AND public[ti]",Signature reversal on public data finds drug uses,Introduction
+R_lim,query,"Lim N[au] AND Pavlidis P[au] AND connectivity map[ti]",CMap results depend on analysis choices / hard to reproduce,Discussion
+R_love,query,"Love MI[au] AND DESeq2[ti]",DESeq2 method,Methods
+R_muzellec,query,"PyDESeq2[ti]",PyDESeq2 Python version,Methods
+R_smyth2004,query,"Smyth GK[au] AND 2004[dp] AND empirical Bayes[ti]",Moderated t / empirical Bayes,Methods
+R_ritchie,query,"Ritchie ME[au] AND limma[ti] AND 2015[dp]",limma,Methods
+R_bh,doi,10.1111/j.2517-6161.1995.tb02031.x,Benjamini-Hochberg FDR,Methods
+R_pedregosa,url,https://jmlr.org/papers/v12/pedregosa11a.html,scikit-learn,Methods
+R_harris,query,"Harris CR[au] AND NumPy[ti] AND 2020[dp]",NumPy,Methods
+R_virtanen,query,"Virtanen P[au] AND SciPy[ti] AND 2020[dp]",SciPy,Methods
+R_mckinney,doi,10.25080/Majora-92bf1922-00a,pandas,Methods
+R_fair,query,"Wilkinson MD[au] AND FAIR Guiding Principles[ti]",FAIR principles,Discussion
+R_drugs,query,"Friedreich ataxia[ti] AND (therapeutic*[ti] OR treatment*[ti] OR therapies[ti]) AND review[pt] AND 2022:2026[dp]",Review of FRDA drug candidates and their evidence (mostly lab / small trials),Methods; Discussion
+R_idebenone,query,"idebenone[ti] AND Friedreich[ti] AND (randomized[tiab] OR phase III[tiab] OR trial[ti])",Idebenone phase III trials did not meet primary endpoint,Methods
+D_GSE305638,pmid,42331777,GSE305638 iPSC heart cells,Methods
+D_GSE104288,pmid,29125828,GSE104288 fibroblasts,Methods
+D_GSE102008,pmid,29790959,GSE102008 blood (Nachun); DE not prediction,Methods; Discussion
+D_GSE226646,pmid,37027192,GSE226646 muscle biopsies + EPO,Methods
+D_GSE98790,pmid,29257745,GSE98790 knockdown/rescue mice,Methods
+D_GSE42960,pmid,23474817,GSE42960 nicotinamide PBMC,Methods
+D_GSE99400,pmid,29192133,GSE99400 Syn-TEF1/JQ1,Methods
+D_GSE145115,pmid,33028632,GSE145115 A-196 / SGC2043,Methods
+D_GSE10745,pmid,18463734,GSE10745 HDAC inhibitor 106 KIKI mice,Methods
+D_GSE271798,pmid,39171530,GSE271798 NR/NMN mouse hearts,Methods
+D_GSE11204,pmid,20090835,GSE11204 blood incl. 28 children ICARS,Methods
+D_GSE30933,pmid,22162061,GSE30933 check set,Methods
+D_GSE226581,pmid,37691621,GSE226581 check set,Methods
+D_GSE31208,pmid,19805308,GSE31208 check set,Methods
+D_GSE15848,pmid,19376812,GSE15848 check set,Methods
+D_GSE244886,pmid,38420191,GSE244886 check set,Methods

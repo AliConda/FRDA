@@ -1,0 +1,16 @@
+key,mode,lookup,claim_in_paper,cited_in
+S_dmf,query,"dimethyl fumarate[tiab] AND (Friedreich[tiab] OR frataxin[tiab])",Evidence that dimethyl fumarate helps in FRDA models or patients (S5 Table),S5 Table
+S_resveratrol,query,"resveratrol[tiab] AND Friedreich[tiab]",Evidence for resveratrol in FRDA (cells / open-label trial) (S5 Table),S5 Table
+S_dyclonine,pmid,25113747,Evidence for dyclonine in FRDA (animal models / patient buccal cells) (S5 Table),S5 Table
+S_etravirine,query,"etravirine[tiab] AND (frataxin[tiab] OR Friedreich[tiab])",Evidence for etravirine raising frataxin (S5 Table),S5 Table
+S_nicotinamide,query,"nicotinamide[tiab] AND Friedreich[tiab] AND (trial[tiab] OR patients[tiab])",Evidence for nicotinamide in FRDA patients (S5 Table),S5 Table
+S_rg2833,query,"(RG2833[tiab] OR RG-2833[tiab] OR (HDAC3[tiab] AND inhibitor[tiab])) AND (Friedreich[tiab] OR frataxin[tiab])",Evidence for RG2833 / HDAC3 inhibitor in FRDA (S5 Table),S5 Table
+S_sulforaphane,query,"sulforaphane[tiab] AND (Friedreich[tiab] OR frataxin[tiab])",Evidence for sulforaphane in FRDA models (S5 Table),S5 Table
+S_rapamycin,query,"(rapamycin[tiab] OR sirolimus[tiab]) AND (Friedreich[tiab] OR frataxin[tiab])",Evidence for rapamycin in FRDA models (S5 Table),S5 Table
+S_calcitriol,query,"(calcitriol[tiab] OR vitamin D[tiab]) AND (Friedreich[tiab] OR frataxin[tiab])",Evidence for calcitriol in FRDA cells (S5 Table),S5 Table
+S_bardoxolone,query,"omaveloxolone[tiab] AND bardoxolone[tiab]",Bardoxolone methyl is a related compound to omaveloxolone (both synthetic triterpenoid Nrf2 activators) - justifies stand-in,Methods
+S_pioglitazone,query,"pioglitazone[tiab] AND Friedreich[tiab]",Evidence for pioglitazone in FRDA (trial result) (S5 Table),S5 Table
+S_deferiprone,query,"deferiprone[tiab] AND Friedreich[tiab] AND (trial[tiab] OR randomized[tiab])",Evidence for deferiprone in FRDA (trial result) (S5 Table),S5 Table
+S_epicatechin,query,"epicatechin[tiab] AND Friedreich[tiab]",Evidence for epicatechin in FRDA (open-label trial) (S5 Table),S5 Table
+S_varenicline,query,"varenicline[tiab] AND (Friedreich[tiab] OR ataxia[ti])",Evidence for varenicline in FRDA (small trial) (S5 Table),S5 Table
+R_geo2,query,"Gene Expression Omnibus[ti] AND (Barrett T[au] OR Clough E[au])",GEO public repository,Introduction
