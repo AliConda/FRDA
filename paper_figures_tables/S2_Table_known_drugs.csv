@@ -1,0 +1,16 @@
+drug,set,evidence,ref_keys,ref_numbers
+bardoxolone methyl,main,"Nrf2 activator, like omaveloxolone; no FRDA trial result",S_bardoxolone;R_moxie,"35,10"
+dimethyl fumarate,main,"Frataxin up in patient cells, mice and humans; no heart benefit in a mouse study",S_dmf;S_dmf_heart,"37,38"
+resveratrol,main,Frataxin up in patient fibroblasts and lymphoblastoid cells; clinical testing not successful; no rise in iPSC neurons,S_resv_nam,39
+dyclonine,main,Cells and mouse brain; buccal-cell frataxin up in 6 of 8 patients (small pilot),S_dyclonine,40
+etravirine,main,"Patient cells; pilot phase 2 trial, 35 patients, change in SARA progression",S_etravirine;S_etravirine_trial,"41,42"
+nicotinamide,main,Frataxin up in cells; clinical testing not successful,D_GSE42960;S_resv_nam,"43,39"
+RG-2833,main,Phase I trial: frataxin mRNA up in blood cells,S_rg2833,44
+sulforaphane,main,iPSC-derived sensory neurons only,S_sulforaphane,45
+sirolimus,main,Yeast model only,S_rapamycin,46
+calcitriol,main,"1-year trial, 20 patients: frataxin up, no neurological improvement",S_calcitriol,47
+pioglitazone,broad,One trial; results never published,S_pioglitazone,48
+deferiprone,broad,Randomised trial: 40 mg/kg made ataxia scores worse; heart (LV) mass went down,S_deferiprone,49
+epicatechin,broad,"Open-label phase II, 10 patients",S_epicatechin,50
+varenicline,broad,"Case report, 2 patients",S_varenicline,51
+idebenone,negative,No benefit in a phase III trial,R_idebenone,36

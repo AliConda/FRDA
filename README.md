@@ -2,7 +2,7 @@
 
 Code for the paper:
 
-> Salimian A. Is public omics data ready for machine learning in Friedreich's ataxia? A drug-ranking and a severity-prediction case study. (Submitted to PLOS ONE, 2026.)
+> Salimian A, Anjomani-Virmouni S. Is public omics data ready for machine learning in Friedreich's ataxia? A drug-ranking and a severity-prediction case study. (Submitted to PLOS ONE, 2026.)
 
 All data are public. The code downloads them, builds FRDA gene-expression fingerprints, ranks LINCS drugs against them, tests the ranking with known FRDA drugs, scores all 55 public FRDA datasets for machine-learning use, and tests whether blood gene expression predicts disease stage. It also redraws the paper's figures and supporting tables.
 
@@ -47,6 +47,8 @@ Run each script from the top, one after another, in this order:
 4. `Experiment_3/E3_01` to `E3_06`
 5. `Experiment_4/E4_01` to `E4_07`
 6. `paper_figures_tables/make_figs.py` and `build_si.py`
+
+`build_si.py` reads S2 Table from `Paper/Tables/S2_Table_known_drugs.csv` (the hand-checked evidence for each known drug, with reference numbers from the published paper). A copy is in `paper_figures_tables/`; put it in `Paper/Tables` first.
 
 The `references/` scripts are independent. `06_check_references.py` reads `Paper/References/refs_candidates*.csv` (copies are in `references/`; put them in that folder first) and writes what PubMed and Crossref hold for each reference.
 
